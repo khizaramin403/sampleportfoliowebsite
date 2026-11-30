@@ -5,7 +5,7 @@ export default function About() {
   return (
     <section id="about" className="mx-auto max-w-6xl px-6 py-24 border-t border-white/5">
       <SectionHeading label="01" title="About" />
-      <div className="grid md:grid-cols-3 gap-12">
+      <div className="grid md:grid-cols-3 gap-12" data-reveal>
         <div className="md:col-span-2 space-y-6 text-lg leading-relaxed text-muted">
           <p>{profile.summary}</p>
           <p>

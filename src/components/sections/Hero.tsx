@@ -1,4 +1,5 @@
 import HeroCanvas from "@/components/sections/HeroCanvas";
+import AnimatedText from "@/components/ui/AnimatedText";
 import { profile } from "@/lib/data";
 
 export default function Hero() {
@@ -11,9 +12,10 @@ export default function Hero() {
         <p className="text-sm text-accent mb-6 uppercase tracking-widest">
           {profile.role} · {profile.focus}
         </p>
-        <h1 className="text-6xl md:text-8xl font-medium tracking-tighter leading-[0.95] mb-8">
-          {profile.name}
-        </h1>
+        <AnimatedText
+          text={profile.name}
+          className="text-6xl md:text-8xl font-medium tracking-tighter leading-[0.95] mb-8"
+        />
         <p className="text-lg md:text-xl text-muted max-w-xl mb-10 leading-relaxed">
           {profile.summary}
         </p>

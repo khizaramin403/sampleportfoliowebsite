@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import SmoothScroll from "@/components/layout/SmoothScroll";
+import ScrollReveal from "@/components/layout/ScrollReveal";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import ScrollProgress from "@/components/ui/ScrollProgress";
 import { profile } from "@/lib/data";
 import "./globals.css";
 
@@ -30,6 +32,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={inter.variable}>
       <body>
         <SmoothScroll>
+          <ScrollProgress />
+          <ScrollReveal />
           <Navbar />
           {children}
           <Footer />

@@ -5,7 +5,7 @@ export default function Experience() {
   return (
     <section id="experience" className="mx-auto max-w-6xl px-6 py-24 border-t border-white/5">
       <SectionHeading label="02" title="Experience" />
-      <div className="space-y-16">
+      <div className="space-y-16" data-reveal>
         {experience.map((job) => (
           <article key={`${job.company}-${job.period}`} className="grid md:grid-cols-3 gap-8">
             <div>
