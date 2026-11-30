@@ -1,0 +1,87 @@
+{
+  "v": 2,
+  "id": "zc_mx3ayb5l_kc6f",
+  "sid": "s_mx39soqf_3a13",
+  "repo": "khizaramin403/sampleportfoliowebsite",
+  "ts": 1796045222638,
+  "sha": "50dc7821c16f6fc429f58468b0524b1ef6f48fba",
+  "branch": "main",
+  "delivery": "restore",
+  "msgSubj": "Zerocommit.dev — Restore to c4ad7ae",
+  "msgHash": "d2ce8ffbf10903c2",
+  "files": [
+    [
+      "src/app/globals.css",
+      "m",
+      "man",
+      1,
+      0
+    ],
+    [
+      "src/components/sections/Hero.tsx",
+      "m",
+      "man",
+      1,
+      0
+    ],
+    [
+      "src/components/three/HeroObject.tsx",
+      "m",
+      "man",
+      1,
+      0
+    ],
+    [
+      "src/components/three/HeroScene.tsx",
+      "m",
+      "man",
+      1,
+      0
+    ],
+    [
+      "src/components/three/Particles.tsx",
+      "m",
+      "man",
+      1,
+      0
+    ]
+  ],
+  "sum": {
+    "files": 5,
+    "add": 0,
+    "mod": 5,
+    "del": 0,
+    "src": {
+      "man": 5
+    }
+  },
+  "warn": {
+    "quarantine": 0,
+    "halluc": 0,
+    "secret": 0,
+    "runtime": 0,
+    "override": false
+  },
+  "safety": {
+    "canary": "8/8",
+    "vault": "persistent"
+  },
+  "base": {
+    "gen": 0,
+    "anc": "T",
+    "race": 0
+  },
+  "verify": 1,
+  "ms": 4857,
+  "restore": {
+    "rid": "rst_mx3ayb57_hgf7",
+    "fromSha": "fbc55b8c22e8a6fe60bf9d8fabf18308d42e0422",
+    "fromTree": "72fb0309e276bbbdb2a25256bb82e1fdc1648c16",
+    "toSha": "c4ad7ae69a4918f2e87d0743563945c5818edad7",
+    "toTree": "69fbe9ff4967969ef6a3cf53a71efbe37e20514b",
+    "backup": "backup/main-20261130-132650-fbc55b8",
+    "isUndo": false,
+    "undoesId": ""
+  },
+  "hash": "06cf9ef0a657a664"
+}
