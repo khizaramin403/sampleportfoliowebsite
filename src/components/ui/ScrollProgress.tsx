@@ -21,9 +21,9 @@ export default function ScrollProgress() {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-[60] h-[2px] bg-transparent pointer-events-none">
+    <div className="pointer-events-none fixed left-0 right-0 top-0 z-[60] h-px bg-transparent">
       <div
-        className="h-full bg-accent origin-left"
+        className="h-full origin-left bg-foreground/50"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

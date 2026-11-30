@@ -15,10 +15,11 @@ export default function SmoothScroll({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const instance = new Lenis({
-      lerp: 0.1,
+      lerp: 0.075,
       smoothWheel: true,
-      wheelMultiplier: 1,
-      anchors: { offset: -80 },
+      wheelMultiplier: 0.9,
+      touchMultiplier: 1.1,
+      anchors: { offset: -96 },
     });
 
     instanceRef.current = instance;

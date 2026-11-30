@@ -1,41 +1,32 @@
-import HeroCanvas from "@/components/sections/HeroCanvas";
-import AnimatedText from "@/components/ui/AnimatedText";
 import { profile } from "@/lib/data";
 
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="relative mx-auto max-w-6xl px-6 pt-32 pb-40 min-h-[85vh] flex items-center"
-    >
-      <div className="relative z-10 max-w-3xl">
-        <p className="text-sm text-accent mb-6 uppercase tracking-widest">
+    <section id="hero" className="border-b border-white/5">
+      <div className="mx-auto flex min-h-[78vh] max-w-5xl flex-col justify-center px-6 pb-24 pt-36">
+        <p className="mb-6 text-xs uppercase tracking-[0.22em] text-muted">
           {profile.role} · {profile.focus}
         </p>
-        <AnimatedText
-          text={profile.name}
-          className="text-6xl md:text-8xl font-medium tracking-tighter leading-[0.95] mb-8"
-        />
-        <p className="text-lg md:text-xl text-muted max-w-xl mb-10 leading-relaxed">
+        <h1 className="max-w-4xl text-5xl font-medium leading-[0.95] tracking-tighter text-foreground md:text-7xl lg:text-8xl">
+          {profile.name}
+        </h1>
+        <p className="mt-8 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
           {profile.summary}
         </p>
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="mt-10 flex flex-wrap items-center gap-3">
           <a
             href="#projects"
-            className="px-6 py-3 rounded-full bg-accent text-background text-sm font-medium hover:opacity-90 transition-opacity"
+            className="rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-colors hover:bg-foreground/90"
           >
-            View Projects
+            Selected work
           </a>
           <a
             href="#contact"
-            className="px-6 py-3 rounded-full border border-white/10 text-sm font-medium hover:border-accent hover:text-accent transition-colors"
+            className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-white/30"
           >
-            Get in touch
+            Contact
           </a>
         </div>
-      </div>
-      <div aria-hidden className="absolute inset-0 z-0">
-        <HeroCanvas />
       </div>
     </section>
   );

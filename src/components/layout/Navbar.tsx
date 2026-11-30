@@ -11,15 +11,15 @@ const links = [
 
 export default function Navbar() {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-background/60 border-b border-white/5">
-      <nav className="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="text-sm font-medium tracking-tight">
+    <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/5 bg-background/80 backdrop-blur-xl">
+      <nav className="mx-auto flex h-20 max-w-5xl items-center justify-between px-6">
+        <Link href="/" className="text-sm font-medium tracking-tight text-foreground">
           {profile.name}
         </Link>
-        <ul className="hidden md:flex items-center gap-8 text-sm">
+        <ul className="hidden items-center gap-7 text-xs uppercase tracking-[0.18em] text-muted md:flex">
           {links.map((link) => (
             <li key={link.href}>
-              <a href={link.href} className="text-muted hover:text-foreground transition-colors">
+              <a href={link.href} className="transition-colors hover:text-foreground">
                 {link.label}
               </a>
             </li>
@@ -27,9 +27,9 @@ export default function Navbar() {
         </ul>
         <a
           href={`mailto:${profile.email}`}
-          className="text-sm px-4 py-2 rounded-full border border-white/10 hover:border-accent hover:text-accent transition-colors"
+          className="text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-foreground"
         >
-          Get in touch
+          Contact
         </a>
       </nav>
     </header>
