@@ -18,6 +18,7 @@ export default function SmoothScroll({ children }: { children: ReactNode }) {
       lerp: 0.1,
       smoothWheel: true,
       wheelMultiplier: 1,
+      anchors: { offset: -80 },
     });
 
     instanceRef.current = instance;
