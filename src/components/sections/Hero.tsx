@@ -1,3 +1,4 @@
+import HeroCanvas from "@/components/sections/HeroCanvas";
 import { profile } from "@/lib/data";
 
 export default function Hero() {
@@ -31,7 +32,9 @@ export default function Hero() {
           </a>
         </div>
       </div>
-      <div id="hero-canvas" aria-hidden className="absolute inset-0 z-0 pointer-events-none" />
+      <div aria-hidden className="absolute inset-0 z-0">
+        <HeroCanvas />
+      </div>
     </section>
   );
 }
